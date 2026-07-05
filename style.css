@@ -8,17 +8,19 @@ body{
     justify-content:center;
     align-items:center;
     background-image:url(p.jpg);
-    background-size:100vw 100vh;
+    background-size:cover;
+    background-position:center;
 }
 .container{
     background-color:rgba(255, 255, 255, 0);
-    width:40vw;
+    width:90vw;
     height:70vh;
     margin-top:15vh;
     display:flex;
     backdrop-filter:blur(10px);
     border-radius:20px;
     box-shadow:0px 0px 20px black;
+    max-width:700px;
 }
 .clock{
     height:100%;
@@ -38,18 +40,18 @@ body{
 #hrs{
     height:40%;
     text-align:center;
-    font-size: 150px;
+    font-size:clamp(70px,15vw,150px);
 }
 #colon{
     height:20%;
     text-align:center;
-    font-size: 100px;
+    font-size:clamp(50px,10vw,100px);
     transform:translateY(-25px);
 }
 #mins{
     height:40%;
     text-align:center;
-    font-size:150px;
+    font-size:clamp(70px,15vw,150px);
 }
 #mon{
     margin-left: 5px;
