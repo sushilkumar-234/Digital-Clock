@@ -1,5 +1,5 @@
 let months=["January","February","March","April","May","June","July","August","September","October","November","December"];
-let days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+let days=["SUN","MON","TUE","WED","THU","FRI","SAT"];
 let hours=document.getElementById("hrs");
 let minutes=document.getElementById("mins");
 let seconds=document.getElementById("sec");
